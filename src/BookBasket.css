@@ -1,0 +1,249 @@
+.book-basket-main {
+  min-width: 0;
+  padding: 5px 0 24px;
+}
+
+.basket-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e8e7df;
+}
+
+.basket-eyebrow {
+  color: #9c8057;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.basket-heading h1 {
+  margin: 5px 0;
+  color: #2e4035;
+  font-family: Georgia, 'Malgun Gothic', serif;
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+}
+
+.basket-heading p,
+.basket-count {
+  color: #858b82;
+  font-size: 10px;
+}
+
+.basket-count {
+  padding-bottom: 2px;
+  white-space: nowrap;
+}
+
+.basket-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 25px 13px;
+}
+
+.basket-book {
+  min-width: 0;
+}
+
+.basket-book-cover {
+  aspect-ratio: 0.72;
+  overflow: hidden;
+  margin-bottom: 8px;
+  border-radius: 3px;
+  background: #e7e4d8;
+  box-shadow: 0 4px 10px #24372d15;
+}
+
+.basket-book-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.basket-book h2 {
+  overflow: hidden;
+  margin: 0 0 4px;
+  color: #41483f;
+  font-size: 11px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.basket-book-author {
+  overflow: hidden;
+  margin: 0 0 6px;
+  color: #858b82;
+  font-size: 9px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.basket-book-price {
+  display: block;
+  margin-bottom: 7px;
+  color: #315343;
+  font-size: 11px;
+}
+
+.basket-quantity {
+  display: flex;
+  width: 100%;
+  height: 29px;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #e3e6de;
+  border-radius: 3px;
+  background: #fff;
+}
+
+.basket-quantity button {
+  display: flex;
+  width: 30px;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  color: #526a54;
+  cursor: pointer;
+  font: inherit;
+  font-size: 16px;
+}
+
+.basket-quantity button:disabled {
+  color: #c4c8c0;
+  cursor: default;
+}
+
+.basket-quantity span {
+  color: #465345;
+  font-size: 10px;
+}
+
+.basket-book-empty {
+  visibility: hidden;
+}
+
+.basket-pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 27px;
+  padding-top: 18px;
+  border-top: 1px solid #e8e7df;
+}
+
+.basket-pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.basket-pagination-controls button {
+  display: inline-flex;
+  min-width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  background: transparent;
+  color: #747b71;
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+}
+
+.basket-pagination-controls button:hover:not(:disabled) {
+  border-color: #dce3d8;
+  background: #f5f7f2;
+  color: #315343;
+}
+
+.basket-pagination-controls button.is-current {
+  border-color: #315343;
+  background: #315343;
+  color: #fff;
+}
+
+.basket-pagination-controls .basket-pagination-text {
+  gap: 4px;
+  width: auto;
+  margin-left: 3px;
+  border-color: #e4e6df;
+  background: #fff;
+  color: #596559;
+}
+
+.basket-pagination-controls .basket-pagination-text:disabled {
+  color: #b7bbb4;
+  cursor: default;
+}
+
+.basket-total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: 23px;
+  padding: 18px 20px;
+  border-radius: 4px;
+  background: #f3f5ef;
+  color: #35463a;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.basket-total strong {
+  color: #315343;
+  font-size: 24px;
+}
+
+@media (max-width: 800px) {
+  .basket-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px 11px;
+  }
+}
+
+@media (max-width: 560px) {
+  .book-basket-main {
+    padding-top: 0;
+  }
+
+  .basket-heading h1 {
+    font-size: 22px;
+  }
+
+  .basket-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 12px;
+  }
+
+  .basket-pagination-controls {
+    gap: 2px;
+  }
+
+  .basket-pagination-controls button {
+    min-width: 29px;
+    padding-inline: 5px;
+  }
+
+  .basket-pagination-controls .basket-pagination-text {
+    margin-left: 1px;
+  }
+
+  .basket-total {
+    padding: 16px;
+    font-size: 16px;
+  }
+
+  .basket-total strong {
+    font-size: 21px;
+  }
+}
